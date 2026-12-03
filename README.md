@@ -1,131 +1,90 @@
-<!-- ============ HEADER ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d3e,100:00c9a7&height=200&section=header&text=Mohammed%20Hisham&fontSize=48&fontColor=e6edf3&fontAlignY=38&desc=Building%20AI%20that%20sees%2C%20senses%20%26%20acts%20in%20the%20real%20world&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0b3b36&height=180&text=Mohammed%20Hisham&fontSize=44&fontColor=e6edf3&fontAlign=8&fontAlignY=45&desc=Physical%20AI%20%E2%80%94%20Computer%20Vision%20%E2%80%94%20Edge%20Systems&descSize=15&descAlign=8&descAlignY=68" width="100%" alt="Mohammed Hisham — Physical AI, Computer Vision, Edge Systems" />
 
-<p align="center">
-  <a href="https://github.com/renegade-immortal">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=640&lines=%3E+Physical+AI+%C2%B7+Computer+Vision+%C2%B7+Edge+AI;%3E+Turning+CCTV+feeds+into+real-time+decisions;%3E+Cameras+%2B+sensors+%2B+models+%3D+smarter+spaces;%3E+Shipping+from+the+restaurant+floor+up" alt="Typing SVG" />
-  </a>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Physical%20AI-00c9a7?style=for-the-badge&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vision-OpenCV%20%7C%20YOLO-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Edge-Jetson%20%7C%20Raspberry%20Pi-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-</p>
+I build perception systems for physical spaces. My current work turns ordinary CCTV feeds into real-time operational signals, such as queue length, wait time, footfall and kitchen throughput, for quick-service restaurants.
 
----
+I also run operations at a multi-outlet restaurant brand in Bengaluru, so I design for messy, real-world conditions rather than clean demos.
 
-## 🤖 About Me
+<br/>
 
-```python
-class Hisham:
-    location   = "Bengaluru, India"
-    day_job    = "Ops & procurement @ a multi-outlet QSR brand"
-    building   = "Physical AI for real-world spaces: vision that understands kitchens, counters and queues"
-    focus      = ["Computer Vision", "Edge AI", "Sensor Fusion", "Robotics (learning)"]
-    philosophy = "If a model can't run next to the camera, it isn't done yet."
-```
+### Focus
 
-- 🎥 I build **vision systems that run on live CCTV**: footfall, queue length, service time, kitchen throughput
-- ⚡ Interested in **edge deployment**: getting models fast and small enough for Jetson / Pi-class hardware
-- 🦾 Currently learning **ROS 2** and how perception plugs into robots that move and manipulate
-- 🍔 Background in running real restaurant operations, so I build for messy, real-world conditions, not demos
+**Computer Vision**: detection, tracking and scene understanding on live video<br/>
+**Edge AI**: making models small and fast enough to run next to the camera<br/>
+**Robotics**: learning ROS 2 and how perception feeds into machines that act
 
----
+<br/>
 
-## 🚀 What I'm Building
+### Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>👁️ SenseFlow</h3>
-      <p>Real-time computer vision for restaurants. Reads existing CCTV feeds to measure queues, wait times, footfall and counter activity, and turns them into numbers operators can act on.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-        <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white" />
-      </p>
-      <!-- <a href="https://github.com/renegade-immortal/REPO">→ repo</a> -->
+      <b>SenseFlow</b><br/>
+      <sub>Real-time vision analytics for restaurants. Reads existing CCTV to measure queues, dwell time and counter activity, and turns them into numbers operators can act on.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/YOLO-161b22?style=flat-square&logo=ultralytics&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🧾 Queue Manager &amp; KDS</h3>
-      <p>Kitchen display and queue tooling for high-volume outlets. The software layer that the vision signals feed into, closing the loop from <em>seeing</em> to <em>acting</em>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
-      <!-- <a href="https://github.com/renegade-immortal/REPO">→ repo</a> -->
+      <b>Queue Manager / KDS</b><br/>
+      <sub>Kitchen display and queue tooling for high-volume outlets. This is the layer the vision signals feed into, connecting what the system sees to what the staff do.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
   </tr>
 </table>
 
----
+<br/>
 
-## 🧠 Physical AI Stack
+### Stack
 
-**Perception & ML**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" />
-</p>
+<sub>PERCEPTION</sub><br/>
+<img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/YOLO-161b22?style=flat-square&logo=ultralytics&logoColor=white" />
 
-**Edge & Robotics**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=raspberrypi,arduino,ros,linux&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="48" />
-</p>
+<sub>EDGE / ROBOTICS</sub><br/>
+<img src="https://img.shields.io/badge/NVIDIA%20Jetson-161b22?style=flat-square&logo=nvidia&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-161b22?style=flat-square&logo=raspberrypi&logoColor=white" />
+<img src="https://img.shields.io/badge/ROS%202-161b22?style=flat-square&logo=ros&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=white" />
 
-**Software & Infra**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,react,nextjs,tailwind,nodejs,express&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,git,vscode&theme=dark" />
-</p>
+<sub>SOFTWARE</sub><br/>
+<img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-161b22?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=white" />
 
----
+<sub>INFRA</sub><br/>
+<img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-161b22?style=flat-square&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/GCP-161b22?style=flat-square&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=white" />
 
-## 🛰️ Pipeline I Think In
+<br/>
 
-```
- 📷 Camera / Sensor  ──▶  🧠 Edge Model  ──▶  📊 Event Stream  ──▶  🖥️ Dashboard / KDS  ──▶  🦾 Action
-   (CCTV, depth, IMU)     (detect, track)     (queue, dwell)        (alerts, metrics)        (people or robots)
-```
+### Activity
 
----
+<img src="https://streak-stats.demolab.com/?user=renegade-immortal&theme=dark&hide_border=true&background=0d1117&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&stroke=30363d&cache_seconds=86400" width="100%" alt="GitHub streak" />
 
-## 📊 GitHub Activity
+<img src="https://www.gitskins.com/api/section/heatmap?username=renegade-immortal&theme=github-dark&mode=dark" width="100%" alt="Contribution activity" />
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=renegade-immortal&theme=nightowl&hide_border=true&background=0d1117&ring=00c9a7&fire=00c9a7&currStreakLabel=00c9a7&cache_seconds=86400" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=renegade-immortal&theme=github-dark&mode=dark" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=renegade-immortal&theme=github-dark&mode=dark" alt="Contribution Activity" />
-</p>
+<br/>
 
----
+### Contact
 
-## 🔭 Currently
+<a href="mailto:mohammedhisham00100@gmail.com">Email</a> &nbsp;/&nbsp;
+<a href="https://www.linkedin.com/in/mohammed-hisham-f/">LinkedIn</a>
 
-- 🔬 Training and benchmarking detectors on real outlet footage
-- 📦 Squeezing models down for on-device inference
-- 📚 Learning ROS 2 + robot perception
-- 🤝 Open to collaborating on **vision, edge AI or retail/QSR automation**
-
----
-
-## 🔗 Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mohammedhisham00100@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:0f3d3e,100:0d1117&height=110&section=footer" width="100%" alt="Footer" />
+<sub>Open to collaborating on computer vision, edge AI, or retail and QSR automation.</sub>
